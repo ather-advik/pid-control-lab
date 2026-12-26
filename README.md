@@ -14,6 +14,4 @@ print(command)
 
 Run `python -m unittest -v test_project.py` from the repository root. The tests exercise proportional response, saturation, anti-windup behavior, first-step derivative handling, and invalid time steps.
 
-This is a basic discrete controller: it has no derivative filtering, bumpless transfer, actuator model, or stability guarantee. Gains and units must be chosen for the actual plant; do not connect it to physical equipment without independent engineering review and safeguards.
-
-AI assistance contributed to parts of the implementation and documentation. Treat this as a learning and simulation aid, not a validated hardware controller. See [LICENSE](LICENSE).
+This is a basic discrete controller: it has no derivative filtering, bumpless transfer, actuator model, or stability guarantee. Gains and units must be chosen for the actual plant; do not connect it to physical equipment without independent engineering review and safeguards. Treat this as a learning and simulation aid, not a validated hardware controller. See [LICENSE](LICENSE).
